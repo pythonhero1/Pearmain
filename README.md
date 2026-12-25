@@ -8,6 +8,7 @@ A concept website for a made-up dental practice, by [Oderinde Stephen](https://o
 
 - **Home page** (`index.html`): a bitten apple, a "what's wrong?" picker, a first visit told minute by minute, a price list and a booking form.
 - **Case study** (`case-study/index.html`): the idea, the working parts and what the Squarespace build involved.
+- **Walkthrough** (`video/`): one minute inside the real Squarespace dashboard and editor, then the finished site. It is edited from screenshots of the build.
 
 | Case study | Phone |
 | --- | --- |
